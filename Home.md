@@ -1,15 +1,6 @@
 Welcome to the final-project-assignment-anuh wiki!
 
 # ECEN 5713 AESD Final Project
-
-# final-project-application-code
-
-## Application Code
-The application code will be hosted here
-- Socket communication code
-- LCD code
-- BME code
-
 ##  Automotive Monitoring System ##
 
 ## Project Overview ##
