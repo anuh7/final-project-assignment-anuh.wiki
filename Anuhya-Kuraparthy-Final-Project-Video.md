@@ -1,21 +1,29 @@
 # Automotive Monitoring System 
 
-# Overview 
+# Overview
+This page provides an overview of Anuhya's contribution to the AESD Final Project: **Automotive Monitoring System**
 
-This page provides an overview of work done by Anuhya Kuraparthy in AESD Final Project - "**Automotive Monitoring System** using pressure sensors to improve vehicle safety by detecting low tire pressure and significant pressure differences between tires"
+## Project Goals
+The link to the video can be found here.
+The video demonstrates:
 
-# Video link
+* Project Overview
+* Buildroot setup on Raspberry Pi
+* Tasks accomplished by me in each sprint
+* Socket communication on server side
+* Pressure sensor integration in server
+* Working Demo
+* Challenges faced & lessons learnt
 
-# Video Outline
-* Overview of the project
-* 
-* 
-* Demonstration
+## Challenges
 
-# Challenges
-* 
-* 
+The challenges faced while implementing this project were:
 
-# Lessons learned
-* 
-* 
+
+## Lessons Learned
+The most important topics I learned from this project were:
+* Building a custom embedded Linux image using Buildroot for target hardware
+* Server socket application development for parsing packets
+* Adding I2C support to the image
+* Developing code to interface sensors via I2C
+* Learnt about working in an Agile environment and using Scrum methodology
