@@ -14,6 +14,7 @@ This page provides an overview of work done by Malola Simman Srinivasan Kannan i
 * Demonstration
 
 # Challenges
+The challenges faced in client side while implementing this project were:
 * Setting up SSH faced some challenges like every time need to add key to my known_hosts 
 * Getting LCD display working through GPIO and make sure string overwrites from the beginning position of the cursor
  
