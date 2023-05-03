@@ -14,8 +14,8 @@ This page provides an overview of work done by Malola Simman Srinivasan Kannan i
 * Demonstration
 
 # Challenges
-* 
-* 
+* Getting LCD display working through GPIO and make sure string overwrites from the begging position of the cursor
+* connecting to my server side 
 
 # Lessons learned
 * 
