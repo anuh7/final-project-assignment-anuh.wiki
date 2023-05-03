@@ -15,8 +15,12 @@ This page provides an overview of work done by Malola Simman Srinivasan Kannan i
 
 # Challenges
 * Setting up SSH faced some challenges like every time need to add key to my known_hosts 
-* Getting LCD display working through GPIO and make sure string overwrites from the begging position of the cursor
+* Getting LCD display working through GPIO and make sure string overwrites from the beginning position of the cursor
  
 
 # Lessons learned
-* Buil
+* Building a custom embedded Linux image using Buildroot for target hardware
+* client socket application development and logging tire pressure value in a separate file
+* Adding GPIO packages in the Rpi hardware
+* Developed code to interface LCD with my client
+* Learnt about working in an Agile environment and using Scrum methodology
