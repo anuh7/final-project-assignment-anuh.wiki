@@ -13,7 +13,6 @@ The video demonstrates:
 * Socket communication on server side
 * Pressure sensor integration in server
 * Working Demo
-* Challenges faced & lessons learnt
 
 ## Challenges
 
