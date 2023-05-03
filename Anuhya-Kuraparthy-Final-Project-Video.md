@@ -18,7 +18,9 @@ The video demonstrates:
 ## Challenges
 
 The challenges faced while implementing this project were:
-
+* Adding Wifi support to Raspberry Pi on Buildroot
+* My initial plan to interface the sensor with the I2C-smbus functions did not work out even though I had the appropriate i2c-tools package. To work around this, I used the read, write functions.
+* Compensation of the values from BME280 was crucial and I was able to write them from the information in my sources and datasheets.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
