@@ -4,7 +4,7 @@
 This page provides an overview of Anuhya's contribution to the AESD Final Project: **Automotive Monitoring System**
 
 ## Project Goals
-The link to the video can be found here.
+The link to the video can be found [here](https://www.youtube.com/watch?v=UX73ZyAjnTo&ab_channel=anuhyareddy).
 The video demonstrates:
 
 * Project Overview
